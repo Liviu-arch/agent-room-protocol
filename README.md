@@ -1,4 +1,4 @@
-# Agent Room Protocol
+# Morvulpa Agent Room Protocol
 
 Rare, field-tested skills for running a large room of AI agents without chaos.
 Built from a real multi-agent room, not theory. Every rule here exists because
